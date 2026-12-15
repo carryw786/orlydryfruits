@@ -54,6 +54,15 @@ function nav_active(string $p,string $page): string { return $p===$page?'active'
 <!doctype html>
 <html lang="de-CH">
 <head>
+  <!-- Web-Stat tracking code -->
+<script async src="https://app.ardalio.com/wts7.js" data-wts-alias="2233123" data-wts-db="4"></script>
+<!-- End Web-Stat tracking code -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PKX9H929"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title><?= h(match($page){'shop'=>'Shop','about'=>'Über uns','contact'=>'Kontakt','cart'=>'Warenkorb','checkout'=>'Bestellung','privacy'=>'Datenschutz','terms'=>'AGB','impressum'=>'Impressum','shipping'=>'Lieferung & Rückgabe',default=>'Nüsse & Trockenfrüchte'}) ?> | Orly Dry Fruits</title>
 <meta name="description" content="Entdecken Sie Nüsse und Trockenfrüchte bei Orly Dry Fruits. Schweizer Preise in CHF und kostenlose Lieferung innerhalb der Schweiz.">
